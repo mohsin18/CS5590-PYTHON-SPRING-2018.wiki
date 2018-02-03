@@ -18,7 +18,7 @@ Task: To validate the password. Find the longest, shortest, reverse and middle w
 
 1. validating the password
 OUTPUT
-
+![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%201/code/images/1.jpg)
 
 IMPLEMENTATION 
 A regular expression specifies a set of strings that matches it,the functions in this module let you check if a particular string matches.Here we use loops along with re to meet password specifications 
