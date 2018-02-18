@@ -303,7 +303,7 @@ the outputs are.
 Request
  ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a6.PNG)
 Return
- https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a7.PNG`
+![]( https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a7.PNG)`
 
 4.most frequent integer using numpy.
 `import numpy as n#importing numpy as n
