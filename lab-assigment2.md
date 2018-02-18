@@ -154,14 +154,14 @@ while x!="exit":#implementing while loop to meet reqirements,exit to exit
 
 the outputs are.
 Display by number
- 
+ ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a2.PNG)
 Display by phone
- 
+ ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a3.PNG)
 Edit by name
- 
+ ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a4.PNG)
 Exit
  
-
+![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a5.PNG)
 3.create a class
 
 import sys
@@ -301,9 +301,9 @@ while h==False:
         sys.exit()
 the outputs are.
 Request
- 
+ ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a6.PNG)
 Return
- 
+ https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a7.PNG
 
 4.most frequent integer using numpy.
 import numpy as n#importing numpy as n
@@ -313,7 +313,7 @@ similar=n.bincount(x)#counting the frequency of words
 final= n.argmax(similar)#most common integer
 print('The repeating integers are: ', final)#printing
 the output is.
- 
+ ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a8.PNG)
 
 
 
