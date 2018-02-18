@@ -164,7 +164,7 @@ Exit
 ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a5.PNG)
 3.create a class
 
-`import sys
+import sys
 class Library: #first class
     def __init__(self,list):#as it is visible we have _init_ constructor in all class
         self.list=list
@@ -298,7 +298,7 @@ while h==False:
                 print("going back to main menu....")
                 break
     if type==4:
-        sys.exit()`
+        sys.exit()
 the outputs are.
 Request
  ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a6.PNG)
