@@ -1,4 +1,4 @@
-CS5590/490-Python/DeepLearning
+``CS5590/490-Python/DeepLearning
 
 
 
@@ -34,7 +34,7 @@ Input/output :
 1. find a book between price range.
 import sys #importing sys
 max=sys.maxsize
-lib={"python":10,"java":20,".net":30,"c":40}#dictionary taken
+`lib={"python":10,"java":20,".net":30,"c":40}#dictionary taken
 a=int(input("enter the upper range : "))
 b=int(input("enter the lower range : "))
 #using simple if else statement to achieve output
@@ -109,7 +109,7 @@ elif a<=max and b>=0:
   else:
     print("you can purchase (%s,%s,%s,%s)"%(list(lib.keys())[0],list(lib.keys())[1],list(lib.keys())[2],list(lib.keys())[3]))
 else:
-  print("we do not have anything for you in this price range")
+  print("we do not have anything for you in this price range")`
 we get output as,
 ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a1.PNG)
  
