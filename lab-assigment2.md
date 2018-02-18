@@ -298,7 +298,7 @@ while h==False:
                 print("going back to main menu....")
                 break
     if type==4:
-        sys.exit()
+        sys.exit()`
 the outputs are.
 Request
  ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a6.PNG)
