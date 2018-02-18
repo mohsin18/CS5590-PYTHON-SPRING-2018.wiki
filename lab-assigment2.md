@@ -114,7 +114,7 @@ we get output as,
 ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a1.PNG)
  
 2.create a contact list and display contact by name ,number edit by name,exit  
-contact=[{"name":"jawad","number":"9966554000","email":"syed@mail.umkc.edu"},{"name":"saad","number":"9998866550","email":"saad@mail.umkc.edu"}]
+`contact=[{"name":"jawad","number":"9966554000","email":"syed@mail.umkc.edu"},{"name":"saad","number":"9998866550","email":"saad@mail.umkc.edu"}]
 x=""#taking dictionaries inside the list
 while x!="exit":#implementing while loop to meet reqirements,exit to exit
   a=input("enter the contact name or number you want to access : ")#display contact by name or number
@@ -150,7 +150,7 @@ while x!="exit":#implementing while loop to meet reqirements,exit to exit
   else:
     print("enter the valid option or enter 'exit' to go back to main menu")
   print("the updated contact list is",contact)
-  x=input("press 'exit' to close or any button to continue : ")
+  x=input("press 'exit' to close or any button to continue : ")`
 
 the outputs are.
 Display by number
@@ -164,7 +164,7 @@ Exit
 ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a5.PNG)
 3.create a class
 
-import sys
+`import sys
 class Library: #first class
     def __init__(self,list):#as it is visible we have _init_ constructor in all class
         self.list=list
@@ -303,15 +303,15 @@ the outputs are.
 Request
  ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a6.PNG)
 Return
- https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a7.PNG
+ https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a7.PNG`
 
 4.most frequent integer using numpy.
-import numpy as n#importing numpy as n
+`import numpy as n#importing numpy as n
 x = n.random.randint(0,20, size= 15)#initializing integers between 0 to 20 of size 15
 print('The random vector generated is: ',x)#print the above logic
 similar=n.bincount(x)#counting the frequency of words
 final= n.argmax(similar)#most common integer
-print('The repeating integers are: ', final)#printing
+print('The repeating integers are: ', final)#printing`
 the output is.
  ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a8.PNG)
 
