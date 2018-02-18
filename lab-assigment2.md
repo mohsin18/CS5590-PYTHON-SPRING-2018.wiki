@@ -111,6 +111,7 @@ elif a<=max and b>=0:
 else:
   print("we do not have anything for you in this price range")
 we get output as,
+![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%202/images/a1.PNG)
  
 2.create a contact list and display contact by name ,number edit by name,exit  
 contact=[{"name":"jawad","number":"9966554000","email":"syed@mail.umkc.edu"},{"name":"saad","number":"9998866550","email":"saad@mail.umkc.edu"}]
