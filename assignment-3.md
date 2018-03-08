@@ -22,9 +22,9 @@ Class ID: 26
 
 
  
-Author: Mohammad Mohsin ali
-Objective: Get familiar with python
-Features:  
+**Author:** Mohammad Mohsin ali
+**Objective:** Get familiar with python
+**Features: ** 
 The objective is to implement the lab task of finding difference between logistic regression and linear regression, support vector machine classification, display lemmatization and k nearnest
 **Configuration:** 
 	Python 3.6.4
@@ -141,7 +141,7 @@ When k is bigger it is computationally expensive, and middle may suffer offer fi
 
 
 
-Deployment: 
+**Deployment:** 
 1.	Save the file in your computer
 2.	Install Python 3.6.4 and PyCharm IDE on your machine.
 3.	click open-files -location of the saved folder on pycharm.
@@ -149,7 +149,7 @@ Deployment:
 5.	Right click on the code screen and then click on run .
 6.	Enter input to see output.
 
-limitation 
+**limitation** 
 1.Task 2 runs for only certain datasets, and doesn’t run for boston etc . 
 
 
