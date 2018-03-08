@@ -31,7 +31,7 @@ Configuration:
 IDE: JetBrains PyCharm community Edition 2017.3.3
 Numpy 1.14.0
 Input/output : 
-1. difference between logistic regression
+**1.** difference between logistic regression
 from sklearn import datasets
 import matplotlib.pyplot as pt
 from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
@@ -53,6 +53,7 @@ pt.show()
 lda is mostly categorization when compared to logistic regression is used in uneven ratio’s
 
  ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%203/images/x1.PNG)
+
 **2.** support vector machine classification 
 from sklearn import datasets,metrics 
 from sklearn import svm 
@@ -75,7 +76,8 @@ the outputs and explanation is
 rbf is better for non linear problems where as kinear kernel works best for data sets.rbf is used here
  
 ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%203/images/x2.PNG)
-3.lemetizaion
+
+**3**.lemetizaion
 import nltk
 from nltk.tokenize import sent_tokenize,word_tokenize
 from nltk.util import ngrams
@@ -126,7 +128,7 @@ the outputs and explanation is,
 we are implementing lemmatization and then the performing various tasks required
  ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%203/images/x3.PNG)
 
-4.views on k nearest algorithm and explanation.
+**4**.views on k nearest algorithm and explanation.
 When k is bigger it is computationally expensive, and middle may suffer offer fitting and when k is smaller it may be underfitting. We have make sure k is bigger to avoid cv error and smaller to reduce computational complexity.
 
 
