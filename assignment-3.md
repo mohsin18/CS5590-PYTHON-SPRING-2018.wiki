@@ -53,7 +53,7 @@ pt.show()
 lda is mostly categorization when compared to logistic regression is used in uneven ratio’s
 
  ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/lab%20assignment%203/images/x1.PNG)
-2. support vector machine classification 
+**2.** support vector machine classification 
 from sklearn import datasets,metrics 
 from sklearn import svm 
 from sklearn.model_selection import train_test_split 
