@@ -26,11 +26,14 @@ Author: Mohammad Mohsin ali
 Objective: Get familiar with python
 Features:  
 The objective is to implement the lab task of finding difference between logistic regression and linear regression, support vector machine classification, display lemmatization and k nearnest
-Configuration: 
+**Configuration:** 
 	Python 3.6.4
-IDE: JetBrains PyCharm community Edition 2017.3.3
+
+**IDE:** JetBrains PyCharm community Edition 2017.3.3
 Numpy 1.14.0
-Input/output : 
+
+**Input/output :** 
+
 **1.** difference between logistic regression
 from sklearn import datasets
 import matplotlib.pyplot as pt
