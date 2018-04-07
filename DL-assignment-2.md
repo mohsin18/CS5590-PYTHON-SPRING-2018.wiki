@@ -14,8 +14,10 @@
 ## Id-16246618
 ## Class Id -26
 
-### Introduction: This assignment deals with implementation of logistic regression using tensor flow concepts.
-### Task: implementation of logistic regression using a new dataset, finding its graph and changing the hyper parameter
+### Introduction:
+ This assignment deals with implementation of logistic regression using tensor flow concepts.
+### Task: 
+implementation of logistic regression using a new dataset, finding its graph and changing the hyper parameter
 ### Approaches:
 The construction of logistic regression is same that of linear regression, but we have lot more TensorFlow has a wonderful support for batching data, that way we don’t have to calculate every gradient and slow the process. 
 ### Workflow:
