@@ -1,8 +1,8 @@
-	# DEEP LEARNING 
+	  # DEEP LEARNING 
 		   	 # Lab Assignment -1
 
 
-          #  UMKC
+           # UMKC
 
 
 
