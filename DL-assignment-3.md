@@ -36,9 +36,11 @@ CNN
  ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/deep%20assignment%203/pictures/4.png)
  ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/deep%20assignment%203/pictures/5.png)
 RNN
+
  ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/deep%20assignment%203/pictures/6.PNG)
 
 LSTM
+
  ![](https://github.com/mohsin18/CS5590-PYTHON-SPRING-2018/blob/master/deep%20assignment%203/pictures/7.PNG)
 As we can see from the above three results CNN has better overall reliability when compared to other two models. As CNN is used for text classification uses any activation function and multilayer perceptron. Where as RNN is model connections between directed graph along the sequence. LSTM is subsection of RNN which uses special units. Among the three models the accuracy of LSTM is least
 Conclusion:
