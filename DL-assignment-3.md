@@ -14,11 +14,16 @@ Name-Mohammad Mohsin Ali
 Id-16246618
 Class Id -26
 
-Introduction: This assignment deals with implementation of CNN, RNN and LSTM using tensor flow concepts.
-Objective: The objective is get familiar with the concepts of deep learning and Tensor Flow. Implementation of Convolutional neural networks, Recurrent neural network and Long short-term memory using text classification dataset. Then the comparison of their respective accuracies
-Approaches:
+**Introduction:** This assignment deals with implementation of CNN, RNN and LSTM using tensor flow concepts.
+
+**Objective:** The objective is get familiar with the concepts of deep learning and Tensor Flow. Implementation of Convolutional neural networks, Recurrent neural network and Long short-term memory using text classification dataset. Then the comparison of their respective accuracies
+
+**Approaches:**
+
 First, we train all data sets for different models available. Hyper parameters are set then for all three model that are up for evaluation. Then programs are being run and comparison is made between CNN, RNN and RNN using LSTM.
-Workflow:
+
+**Workflow:**
+
 Here we are using tensorboard to show the work flow all three networks.
 
 **CNN:**
